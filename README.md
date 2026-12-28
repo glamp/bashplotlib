@@ -42,11 +42,15 @@ from bashplotlib.scatterplot import plot_scatter
 ```
 <img src="examples/img/scatterplothelp.png">
 
-```
+Pass `showSummary=True` to print statistics below the histogram:
+
+```python
 from bashplotlib.histogram import plot_hist
+plot_hist([1, 2, 2, 3, 4], height=3, showSummary=True)
 ```
 
-<img src="examples/img/histogramhelp.png">
+In Python, the summary is off by default. The `hist` command shows it by
+default. Use `hist --nosummary` to hide it.
 
 ## examples
 ```
